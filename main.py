@@ -33,6 +33,11 @@ def _read_tapped(path):
 
 
 def choose_text(input_dir):
+    """Return the tapped letter if valid, else FALLBACK.
+
+    Checks the_whole_letter.txt next to this script first, then in input_dir.
+    A candidate is used only when it is 1..1000 characters and not blank.
+    """
     here = os.path.dirname(os.path.abspath(__file__))
     candidates = (
         os.path.join(here, TAPPED_FILENAME),
@@ -46,8 +51,8 @@ def choose_text(input_dir):
 
 
 def main():
-    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    input_dir = os.environ.get("MAKEFUN_INPUT_DIR", "/input")
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
+    input_dir = os.environ.get("MAKEFUN_INPUT_DIR") or "/input"
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
         f.write(choose_text(input_dir))
