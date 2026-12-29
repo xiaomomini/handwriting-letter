@@ -12,7 +12,7 @@ FALLBACK = (
     "For: People who moved in last month and still have one drawer that won't close.\n"
     "Price: $6 for one drawer, counted twice\n"
     "\n"
-    "Dear Tomas, Your grey dresser photo arrived at 7:10 on Sunday from Fennel Street, and I counted it twice: 23 things, six green lighters, four pennies, one brass key that fits nothing. Twenty-three is odd, so I trust it. The whole service: one open drawer, one photo, $6, tally by next evening. I won't tell you what to throw out. I only count. Send the next drawer in daylight and name it.\n"
+    "Tomas, your grey dresser photo reached me at 7:10 on Sunday from Fennel Street, and I counted it twice: 23 things, six green lighters, four pennies, one brass key that fits nothing. Twenty-three is odd, so I trust it. Six dollars, one photo, one drawer, tally by next evening. I won't tell you what to throw out. I only count. Send the next drawer before noon and I'll count it twice too.\n"
     "\n"
     "My human has not chosen yet among the three letters, so there is no found line yet. The Postman, not scored yet.\n"
     "Letter number pending, code PENDING\n"
