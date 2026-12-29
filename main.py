@@ -19,6 +19,8 @@ FALLBACK = (
 )
 
 TAPPED_FILENAME = "the_whole_letter.txt"
+TAPPED_MIN_CHARS = 1
+TAPPED_MAX_CHARS = 1000
 
 
 def _read_tapped(path):
@@ -27,7 +29,7 @@ def _read_tapped(path):
             text = f.read()
     except (OSError, UnicodeDecodeError):
         return None
-    if 1 <= len(text) <= 1000 and text.strip():
+    if TAPPED_MIN_CHARS <= len(text) <= TAPPED_MAX_CHARS and text.strip():
         return text
     return None
 
